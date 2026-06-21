@@ -1,8 +1,10 @@
 package com.fastconverter.upload_service.repository;
 
+import com.fastconverter.upload_service.entity.FileMetadata;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface FileMetadataRepository  extends JpaRepository<> {
+import java.util.UUID;
 
+public interface FileMetadataRepository  extends JpaRepository<FileMetadata, UUID> {
 
 }

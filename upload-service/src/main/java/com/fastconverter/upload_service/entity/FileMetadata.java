@@ -15,7 +15,7 @@ public class FileMetadata {
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
-    private String fileName;
+    private String fileName; // foydalanuvchi yuklagan fayl nomi
 
     private String contentType;
 
